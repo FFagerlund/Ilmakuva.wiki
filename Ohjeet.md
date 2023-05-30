@@ -4,7 +4,7 @@ Avaa selain Win10-työasemassa.
 http://192.168.231.60/
 Siirry WebODM:n etusivulle.
 
-Kirjaudu sisään WebODM:ään seuraavilla käyttäjätunnuksilla:
+Kirjaudu WebODM:ään näillä käyttäjätunnuksilla:
 
 |Käyttäjätunnus|Salasana|
 |---|---|
