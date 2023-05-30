@@ -6,6 +6,7 @@ lisättiin Serverin Domainiin
 Inbound rule 1433
 Outbound rule 1433
 
+
 Verkkoprotokolla
 
 Napsauta hiiren kakkospainikkeella "TCP/IP":iä ja valitse "Ominaisuudet".
