@@ -12,13 +12,13 @@ Kirjaudu WebODM:ään näillä käyttäjätunnuksilla:
 
 Projektin luominen ja kuvien prosessointi WebODMssä:
 
-napsauta etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
+paina etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
 
 Anna nimi ja paina "+ Create Project" -painiketta.
 
 Paina projektin kohdalla oikealla olevaa "select images" -painiketta.
 
-Valitse kuvat ja paina "OPEN" -painiketta.
+Valitse kuvat ja paina open.
 
 Valitse Options kohdasta kuvankäsittelyvaihtoehto
 
@@ -32,7 +32,7 @@ Kun kuva on käsitelty, "Tasks", "viewmap" ja "Edit" -kohdissa on plusmerkki. Pa
 
 
 
-Napsauta "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS". Tämä lataa ZIP-tiedoston "Downloads"-kansioon.
+paina "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS". Tämä lataa ZIP-tiedoston "Downloads"-kansioon.
 
 
 
@@ -42,22 +42,18 @@ QGIS:n käyttäminen:
 
 Avaa QGIS käyttämällä työpöydän pikakuvaketta.
 
-Napsauta isoa lukevaa "New Projekt" -painiketta oikealla tai vasemmassa yläkulmassa napsauta "Project" ja valitse "New".
+paina isoa lukevaa "New Projekt" -painiketta oikealla tai vasemmassa yläkulmassa paina "Project" ja valitse "New".
 
 Avaa tiedostonhallinta ja siirry purkamasi ZIP-tiedoston sijaintiin. Avaa kansio ja vedä kaikki .json-päätteiset tiedostot vasemman alakulman "Layers"-ruutuun QGIS:ssä.
 
 Kun haluat tallentaa QGIS-projektin PostgreSQL-palvelimelle
 
-Napsauta "Project" -valikkoa yläpalkissa ja valitse "Save to".
+paina "Project" -valikkoa yläpalkissa ja valitse "Save to".
 
-Valitse "PostgreSQL" ja napsauta "OK".
+Valitse "PostgreSQL" ja paina "OK".
 
-Napsauta tehtäväpalkista "Database", mikä avaa DB Managerin.
+paina tehtäväpalkista "Database", mikä avaa DB Managerin.
 
-Valitse DB Managerista "PostGIS". Tarvittaessa napsauta hiiren oikealla painikkeella "Connect" ja anna käyttäjätunnus "postgres" ja salasana "Q2werty".
+Valitse DB Managerista "PostGIS". Tarvittaessa paina hiiren oikealla painikkeella "Connect" ja anna käyttäjätunnus "postgres" ja salasana "Q2werty".
 
 Kun kohde on valittuna, paina "Import Layer/File" -painiketta.
-
-
-
-
