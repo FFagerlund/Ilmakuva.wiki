@@ -1,6 +1,3 @@
-Ohjeet Windows 10-työaseman, Linux SRV1- ja Linux SRV2-järjestelmien käynnistämiseen:
-
-Käynnistä Windows 10-työasema, Linux SRV1 ja Linux SRV2.
 WebODM-selaimen avaaminen Windows 10-työasemalla:
 
 Avaa selain Windows 10-työasemassa.
