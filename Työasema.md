@@ -1,0 +1,1 @@
+Windows 10 johon asennettu Qgis,PGAdmin,SSMS ja jotain domain käyttö työkaluja
