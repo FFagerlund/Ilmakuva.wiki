@@ -12,11 +12,11 @@ Kirjaudu WebODM:ään näillä käyttäjätunnuksilla:
 
 Projektin luominen ja kuvien prosessointi WebODMssä:
 
-paina etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
+paina etusivun oikeassa yläkulmassa olevaa  ADD PROJECT nappulaa.
 
-Anna nimi ja paina "+ Create Project" -painiketta.
+Anna nimi ja paina "+ Create Project" -nappulaa.
 
-Paina projektin kohdalla oikealla olevaa "select images" -painiketta.
+Paina projektin kohdalla oikealla olevaa "select images" -nappulaa.
 
 Valitse kuvat ja paina open.
 
@@ -26,15 +26,9 @@ Paina oikeassa alakulmassa olevaa "Review" nappulaa
 
 Paina Start Processing nappulaa ja odota kuvan käsittelyä
 
-
-
 Kun kuva on käsitelty, "Tasks", "viewmap" ja "Edit" -kohdissa on plusmerkki. Paina plusmerkkiä, jolloin avautuu lisää vaihtoehtoja.
 
-
-
 paina "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS". Tämä lataa ZIP-tiedoston "Downloads"-kansioon.
-
-
 
 Pura ZIP-tiedosto.
 
@@ -42,18 +36,18 @@ QGIS:n käyttäminen:
 
 Avaa QGIS käyttämällä työpöydän pikakuvaketta.
 
-paina isoa lukevaa "New Projekt" -painiketta oikealla tai vasemmassa yläkulmassa paina "Project" ja valitse "New".
+paina New Projekt nappulaa yläkulmassa paina Project ja valitse New.
 
 Avaa tiedostonhallinta ja siirry purkamasi ZIP-tiedoston sijaintiin. Avaa kansio ja vedä kaikki .json-päätteiset tiedostot vasemman alakulman "Layers"-ruutuun QGIS:ssä.
 
-Kun haluat tallentaa QGIS-projektin PostgreSQL-palvelimelle
+QGIS-projektin Tallennus PostgreSQL-palvelimelle
 
-paina "Project" -valikkoa yläpalkissa ja valitse "Save to".
+paina Project valikkoa yläpalkissa ja valitse Save to ja valitse PostgreSQL.
 
-Valitse "PostgreSQL" ja paina "OK".
+tai 
 
 paina tehtäväpalkista "Database", mikä avaa DB Managerin.
 
 Valitse DB Managerista "PostGIS". Tarvittaessa paina hiiren oikealla painikkeella "Connect" ja anna käyttäjätunnus "postgres" ja salasana "Q2werty".
 
-Kun kohde on valittuna, paina "Import Layer/File" -painiketta.
+Kun kohde on valittuna, paina Import Layer/File nappulaa.
