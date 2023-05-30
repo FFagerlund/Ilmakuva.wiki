@@ -1,0 +1,123 @@
+# Domain liittyminen
+Vaihda DNS serverin ip osoitteeksi
+
+Asennetaan tarvittavat paketit:
+```
+apt -y install realmd sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+```
+Katsotaan löytääkö AD:n
+```
+realm discover SRV.WORLD
+```
+Tästä tiedostosta piti mennä lisäämään **rdns = false** default_realm kohdan alapuolelle 
+```
+nano /etc/krb5.conf
+```
+Liitytään AD:seen
+```
+realm join SRV.WORLD
+```
+
+## Docker asennus 
+
+Päivitetään tiedot:
+```
+sudo apt-get update
+```
+Asennetaan Dockerin tarvitsemat riippuvuudet:
+```
+sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+```
+Lisätään Dockeriin virallinen avain:
+```
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/dokcer-archive-keyring.gpg
+```
+Lisätään Dockerin apt-repositorio:
+```
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+Päivitetään tiedot uudestaan:
+```
+sudo apt-get update
+```
+Asennetaan Docker-ohjelma:
+```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+## Portainer
+
+Luodaan Docker kontti portainer sovellukselle:
+
+```sudo docker volume create portainer_data```
+
+```sudo docker run -d -p 9000:9000 --name portainer --restart always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce```
+
+> Portainer on käytettävissä osoitteessa http://localhost:9000
+
+## WebODM
+ 
+Neljä ohjelmaa mitkä pitää ladata:
+
+* Docker
+* Git
+* Python (2 or 3)
+* Pip
+
+Lataus ubuntu koneeseen
+
+```
+$ sudo apt update
+$ curl -fsSL https://get.docker.com -o get-docker.sh
+$ sh get-docker.sh
+$ sudo apt install -y git python python-pip
+```
+
+Tarvitaan myös dockercompose skripti tarkistetaan onko se jo ladattuna
+
+```
+$ docker-compose --version
+```
+
+Pitäisi tulla tämän lainen vastaus
+
+```
+docker-compose version 1.22.0, build f46880f
+```
+
+Jos ei ole asennettu tällä komennolla saa asennettua
+
+```
+sudo pip install docker-compose
+```
+
+
+## Lataa ja käynnistä WebODM
+
+```
+git clone https://github.com/OpenDroneMap/WebODM
+cd WebODM
+./webodm.sh start --port 80
+```
+
+> avaa selain osoitteeseen: http://localhost:8000
+
+
+### Hyödylliset komennot
+
+```
+# Restart WebODM (useful if things get stuck)
+$ ./webodm.sh restart
+
+# Reset the admin user's password if you forget it
+$ ./webodm.sh resetadminpassword newpass
+
+# Update everything to the latest version
+$ ./webodm.sh update
+
+# Store processing results in the specified folder instead of the default location (inside docker)
+$ ./webodm.sh restart --media-dir /path/to/webodm_results
+
+# See all options
+$ ./webodm.sh --help
+```
