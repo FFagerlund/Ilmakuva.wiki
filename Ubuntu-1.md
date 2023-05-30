@@ -121,3 +121,15 @@ $ ./webodm.sh restart --media-dir /path/to/webodm_results
 # See all options
 $ ./webodm.sh --help
 ```
+## Palomuuri asetukset
+Tarkistetaan onko palomuuri päällä:
+```
+sudo ufw status
+```
+
+```
+sudo ufw allow from 192.168.231.60 to 8000/tcp
+```
+```
+sudo ufw allow from 192.168.231.60 to 9000/tcp
+```
