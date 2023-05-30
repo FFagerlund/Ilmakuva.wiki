@@ -1,7 +1,8 @@
-WebODM-selaimen avaaminen Windows 10-työasemalla:
+WebODM-selaimen avaus Win10-työasemalla
 
-Avaa selain Windows 10-työasemassa.
-Siirry WebODM:n etusivulle. Riittää, että pääset etusivulle.
+Avaa selain Win10-työasemassa.
+http://192.168.231.60/
+Siirry WebODM:n etusivulle.
 
 Kirjaudu sisään WebODM:ään seuraavilla käyttäjätunnuksilla:
 
@@ -9,25 +10,31 @@ Kirjaudu sisään WebODM:ään seuraavilla käyttäjätunnuksilla:
 |---|---|
 |Admin|Q2werty|
 
-Projektin luominen ja kuvien prosessointi WebODM:ssä:
+Projektin luominen ja kuvien prosessointi WebODMssä:
 
-Kun olet kirjautunut sisään WebODM:ään, napsauta etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
+napsauta etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
 
 Anna projektille nimi ja napsauta sitten "+ Create Project" -painiketta.
 
 Paina projektin kohdalla oikealla olevaa "select images" -painiketta.
 
-Valitse haluamasi kuvat (voit valita useita kuvia painamalla Ctrl-näppäintä samalla kun valitset) ja paina "OPEN" -painiketta.
+Valitse kuvat ja paina "OPEN" -painiketta.
 
-Valitse "Option"-kohdasta haluamasi kuvankäsittelyvaihtoehto (esimerkiksi "fast orthophoto").
+Valitse Options kohdasta kuvankäsittelyvaihtoehto
 
-Napsauta oikeassa alakulmassa olevaa "Review" -painiketta.
+Paina oikeassa alakulmassa olevaa "Review" nappulaa
 
-Napsauta "Start Processing" -painiketta ja odota, kunnes kuva on käsitelty.
+Paina Start Processing nappulaa ja odota kuvan käsittelyä
 
-Kun kuva on käsitelty, "Tasks", "viewmap" ja "Edit" -kohdissa on plusmerkki (+). Napsauta plusmerkkiä, jolloin avautuu lisää vaihtoehtoja.
+
+
+Kun kuva on käsitelty, "Tasks", "viewmap" ja "Edit" -kohdissa on plusmerkki. Paina plusmerkkiä, jolloin avautuu lisää vaihtoehtoja.
+
+
 
 Napsauta "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS". Tämä lataa ZIP-tiedoston "Downloads"-kansioon.
+
+
 
 Pura ZIP-tiedosto.
 
