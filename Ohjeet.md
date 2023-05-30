@@ -46,24 +46,18 @@ Napsauta isoa lukevaa "New Projekt" -painiketta oikealla tai vasemmassa yläkulm
 
 Avaa tiedostonhallinta ja siirry purkamasi ZIP-tiedoston sijaintiin. Avaa kansio ja vedä kaikki .json-päätteiset tiedostot vasemman alakulman "Layers"-ruutuun QGIS:ssä.
 
-Kun haluat tallentaa QGIS-projektin PostgreSQL-palvelimelle, voit käyttää kahta tapaa: Tapa 1 (kohta 17) tai tapa 2 (kohdat 18-20).
-
-Tapa 1: Tallentaminen PostgreSQL-palvelimelle (kohta 17):
+Kun haluat tallentaa QGIS-projektin PostgreSQL-palvelimelle
 
 Napsauta "Project" -valikkoa yläpalkissa ja valitse "Save to".
 
 Valitse "PostgreSQL" ja napsauta "OK".
 
-Tapa 2: Tallentaminen PostgreSQL-palvelimelle (kohdat 18-20):
-
-
 Napsauta tehtäväpalkista "Database", mikä avaa DB Managerin.
 
 Valitse DB Managerista "PostGIS". Tarvittaessa napsauta hiiren oikealla painikkeella "Connect" ja anna käyttäjätunnus "postgres" ja salasana "Q2werty".
 
-Kun kohde on valittuna sinisellä, paina "Import Layer/File" -painiketta.
+Kun kohde on valittuna, paina "Import Layer/File" -painiketta.
 
-Onnea! Voit nyt tehdä uuden dokumentaation näiden ohjeiden pohjalta.
 
 
 
