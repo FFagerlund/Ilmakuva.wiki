@@ -14,7 +14,7 @@ Projektin luominen ja kuvien prosessointi WebODMssä:
 
 napsauta etusivun oikeassa yläkulmassa olevaa "+ ADD PROJECT" -painiketta.
 
-Anna projektille nimi ja napsauta sitten "+ Create Project" -painiketta.
+Anna nimi ja paina "+ Create Project" -painiketta.
 
 Paina projektin kohdalla oikealla olevaa "select images" -painiketta.
 
