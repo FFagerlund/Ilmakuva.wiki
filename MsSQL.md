@@ -1,6 +1,7 @@
-SQL asennus perus asetuksilla Kirjautumiseen pystyy käyttämään SQL ja Windows käyttäjää. SQL Admin: KIINTEISTO\peruna
+# SQL asennus perus asetuksilla Kirjautumiseen pystyy käyttämään SQL ja Windows käyttäjää. SQL Admin: KIINTEISTO\peruna
+
 lisättiin Serverin Domainiin
-# SQL Porttien salliminen
+## SQL Porttien salliminen
 Inbound rule 1433
 Outbound rule 1433
 
