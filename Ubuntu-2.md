@@ -116,3 +116,4 @@ postgis_db=# SELECT PostGIS_version();
  3.5 USE_GEOS=1 USE_PROJ=1 USE_STATS=1
 (1 row)
 ```
+Lisättiin Postgrehen uusi database **Ilmakuva** laitettiin postgis extension.
