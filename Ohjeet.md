@@ -28,7 +28,7 @@ Paina Start Processing nappulaa ja odota kuvan käsittelyä
 
 Kun kuva on käsitelty, "Tasks", "viewmap" ja "Edit" -kohdissa on plusmerkki. Paina plusmerkkiä, jolloin avautuu lisää vaihtoehtoja.
 
-paina "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS". Tämä lataa ZIP-tiedoston "Downloads"-kansioon.
+paina "Download assets" -kohdassa olevaa nuolen kuvaa ja sen jälkeen "ALL ASSETS".
 
 Pura ZIP-tiedosto.
 
@@ -38,7 +38,7 @@ Avaa QGIS käyttämällä työpöydän pikakuvaketta.
 
 paina New Projekt nappulaa yläkulmassa paina Project ja valitse New.
 
-Avaa tiedostonhallinta ja siirry purkamasi ZIP-tiedoston sijaintiin. Avaa kansio ja vedä kaikki .json-päätteiset tiedostot vasemman alakulman "Layers"-ruutuun QGIS:ssä.
+Avaa tiedostonhallinta ja siirry purkamasi ZIP-tiedoston sijaintiin. Avaa kansio ja vedä .json-päätteiset tiedostot vasemman alakulman "Layers"-ruutuun QGIS:ssä.
 
 QGIS-projektin Tallennus PostgreSQL-palvelimelle
 
