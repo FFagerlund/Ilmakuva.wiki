@@ -1,5 +1,3 @@
-WebODM-selaimen avaus Win10-työasemalla
-
 Avaa selain Win10-työasemassa.
 http://192.168.231.60/
 Siirry WebODM:n etusivulle.
