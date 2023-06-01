@@ -33,7 +33,6 @@ $ADGroupName = "SQLGroup"
 $serverInstance = "192.168.231.80"
 $databaseName = "Kiinteisto"
  $roleNames = @("db_datareader", "db_datawriter", "db_executor")  
-# Useampi rooli voi olla $roleNames = @("db_datareader", "db_datawriter")
 
 $group = Get-ADGroup -Identity $ADGroupName
 $groupSid = $group.SID.Value
