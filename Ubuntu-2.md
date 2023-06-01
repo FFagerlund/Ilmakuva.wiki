@@ -1,4 +1,4 @@
-Postgre asennnus
+Postgre asennus
 
 ```
 sudo apt update
